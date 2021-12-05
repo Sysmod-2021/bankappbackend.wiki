@@ -1,11 +1,6 @@
 # Sequence Diagram: 
-The sequence diagram depicts the system and user's task and is generated for specific use case scenarios. The given sequence diagrams here show the given tasks  performed by the customer and admin 
-* Account registration/creation
-* Account Login 
-* Transaction creation.
-[Link](https://lucid.app/lucidchart/2ae9eac1-c1c9-498f-9b7b-2d3667f43f5d/edit?viewport_loc=-1458%2C-55%2C3896%2C1201%2C0_0&invitationId=inv_a49b86a0-d5c6-4524-95c1-fc96a5d36a4d)
+The sequence diagram depicts the system and user's task and is generated for specific use case scenarios. The presented sequence diagrams here show the tasks performed by the customer and admin. 
 
-<kbd><img src="https://user-images.githubusercontent.com/77355484/142780226-e96e9a02-b26f-4135-9086-f5541c702797.png"> <kbd> 
 
 
 
