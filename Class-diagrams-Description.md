@@ -11,7 +11,10 @@ The following describes the concept used in the class diagram
     class. 
     even when the library is dissolved.
 
-* "referential bidirectional integrity"
+* referential bidirectional integrity
+    In the class diagram, the User class and Account class are interrelated. The User takes on the association with the multiplicity value of 1..1 
+    which means that when the instance of Account exists, it can either have one instance of User associated with it or no User associated with it 
+    as a result Both User and Account classes are aware of each other and their relationship with each other
 
 * Inheritance
 
