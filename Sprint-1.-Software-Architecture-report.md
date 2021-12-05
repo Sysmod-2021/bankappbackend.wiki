@@ -10,7 +10,7 @@
 | ✅ + in progress | Class diagrams | | Ihar | issue [#24](https://github.com/Sysmod-2021/bankappbackend/issues/24), [#22](https://github.com/Sysmod-2021/bankappbackend/issues/22), in [source code](https://github.com/Sysmod-2021/bankappbackend/tree/main/docs/classes)
 | ✅ | Sequence diagrams | | Monika | issue [#26](https://github.com/Sysmod-2021/bankappbackend/issues/26)
 | TODO | Use cases | | Joanna |
-| TODO | Use case diagrams | optional | Joanna
+| ✅ | Use case diagrams | optional | Joanna | issue [#25](https://github.com/Sysmod-2021/bankappbackend/issues/25)
 | ✅ | Object diagrams | | Fulib, Ramil, jtm | in [source code](https://github.com/Sysmod-2021/bankappbackend/tree/main/docs/objects)
 | might consider | Deployment diagrams | optional |
 
