@@ -6,7 +6,10 @@
 The following describes the concept used in the class diagram
 
 * relationship
-    
+    The class “Bank” is made up of one or more Transactions, Accounts, Administrators, Customers, and Traces. It uses the aggregation connector to show 
+    this relationship, which means they can exist independently of the Bank class and they are not strongly dependent on the lifecycle of the Bank 
+    class. 
+    even when the library is dissolved.
 
 * "referential bidirectional integrity"
 
