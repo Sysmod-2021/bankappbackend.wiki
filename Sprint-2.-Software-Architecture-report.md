@@ -13,3 +13,4 @@
 | ✅ | Use case diagrams | optional | Joanna | issue [#25](https://github.com/Sysmod-2021/bankappbackend/issues/25)
 | ✅ | Object diagrams | | Fulib, Ramil, jtm | in [source code](https://github.com/Sysmod-2021/bankappbackend/tree/main/docs/objects)
 | in progress | Deployment diagrams | optional | Ihar |
+| | Wireframes | | | 
