@@ -5,13 +5,15 @@
 
 The following describes the concept used in the class diagram
 
-* relationship
+* Relationship
+    
     The class “Bank” is made up of one or more Transactions, Accounts, Administrators, Customers, and Traces. It uses the aggregation connector to show 
     this relationship, which means they can exist independently of the Bank class and they are not strongly dependent on the lifecycle of the Bank 
     class. 
     even when the library is dissolved.
 
-* referential bidirectional integrity
+* Referential bidirectional integrity
+    
     In the class diagram, the User class and Account class are interrelated. The User takes on the association with the multiplicity value of 1..1 
     which means that when the instance of Account exists, it can either have one instance of User associated with it or no User associated with it 
     as a result Both User and Account classes are aware of each other and their relationship with each other
