@@ -3,8 +3,8 @@
 
 | Status | Task name | Note | Responsible | Link
 |--------|-----------|------|-------------|------
-| ✅ | Event storming | | everybody (?) | [miro board](https://miro.com/app/board/o9J_lk2Oh94=/)
-| ✅ | User Stories | | everybody (?) | [Specification](https://docs.google.com/document/d/1AjevAXSdgcHC6yfwMc1QbsvFRuz3pfRowHIOu4XMXEU/edit#heading=h.ai6wgrergkxn), [initial setup](https://github.com/Sysmod-2021/bankappbackend/issues/24), [user story](https://github.com/Sysmod-2021/bankappbackend/issues?q=is%3Aany+label%3A%22user+story%22) tag
+| ✅ | Event storming | | Armin, Joanna, jtm, Dami, Zhaosi, Iryna, Ramil, Kenny, Chioma, Monika, Jonas, Ihar | [miro board](https://miro.com/app/board/o9J_lk2Oh94=/)
+| ✅ | User Stories | | Jonas, Iryna, Kenny, Chioma, Zhaosi, Joanna, Dami, jtm, Ihar, Monika, Armin | [Specification](https://docs.google.com/document/d/1AjevAXSdgcHC6yfwMc1QbsvFRuz3pfRowHIOu4XMXEU/edit#heading=h.ai6wgrergkxn), [initial setup](https://github.com/Sysmod-2021/bankappbackend/issues/24), [user story](https://github.com/Sysmod-2021/bankappbackend/issues?q=is%3Aany+label%3A%22user+story%22) tag
 | ✅ | Personas | | Joanna | issue [#23](https://github.com/Sysmod-2021/bankappbackend/issues/23)
 | ✅ | Component diagrams | | Ramil, Ihar | issue [#27](https://github.com/Sysmod-2021/bankappbackend/issues/27), in [source code](https://github.com/Sysmod-2021/bankappbackend/tree/main/docs/components)
 | ✅ | Class diagrams | | Ihar | issue [#24](https://github.com/Sysmod-2021/bankappbackend/issues/24), [#22](https://github.com/Sysmod-2021/bankappbackend/issues/22), in [source code](https://github.com/Sysmod-2021/bankappbackend/tree/main/docs/classes)
