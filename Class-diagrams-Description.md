@@ -3,16 +3,17 @@
 
 ![backend-classes](https://user-images.githubusercontent.com/6259054/142269088-c0e334f6-784f-4c60-9847-a32f9ead4b76.png)
 
+The following describes the concept used in the class diagram
+
 * relationship
     
 
-
 * "referential bidirectional integrity"
 
-* inheritance
+* Inheritance
 
-   In the below example the class diagram describes the classes from the Product warehouse exercise. The ProductWarehouseWithHistory class inherits the 
-   ProductWarehouse class, which, in turn, inherits the Warehouse class. ChangeHistory is a separate class connected to the ProductWarehouse. 
-   ProductWarehouseWithHistory knows about the ChangeHistory but the ChangeHistory does not know about the ProductWarehouseWithHistory.
+   In the above class, the diagram describes the classes for the bank app project. The Administrator and the customer class inherits the 
+   User class. Other classes like Account are a separate class connected to user Class. The Administrator and the customer class acquires the 
+   properties of the User class and can use them in their class.
 
 * cardinality of relationships
