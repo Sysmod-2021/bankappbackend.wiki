@@ -17,3 +17,6 @@ The following describes the concept used in the class diagram
    properties of the User class and can use them in their class.
 
 * cardinality of relationships
+
+   In the class diagram, one transaction may include multiple Trace and one User may include multiple trace, while one user may have one account, This 
+   is denoted using the notation 1...1.
