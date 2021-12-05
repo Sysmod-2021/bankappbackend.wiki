@@ -12,4 +12,4 @@
 | ✅ | Use cases | | Jonas, Iryna | [product specification](https://docs.google.com/document/d/1AjevAXSdgcHC6yfwMc1QbsvFRuz3pfRowHIOu4XMXEU/edit#heading=h.cj2dh44a4xqg) (see functional and non-functional requirements sections)
 | ✅ | Use case diagrams | optional | Joanna | issue [#25](https://github.com/Sysmod-2021/bankappbackend/issues/25)
 | ✅ | Object diagrams | | Fulib, Ramil, jtm | in [source code](https://github.com/Sysmod-2021/bankappbackend/tree/main/docs/objects)
-| in progress | Deployment diagrams | optional |
+| in progress | Deployment diagrams | optional | Ihar |
